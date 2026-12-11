@@ -1,0 +1,957 @@
+.collection-hero,
+.category-page-heading {
+  width: min(100% - 48px, 1120px);
+  margin: 0 auto;
+  padding: 55px 0 30px;
+}
+
+.collection-hero h1,
+.category-page-heading h1,
+.auth-card h1 {
+  margin-top: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(36px, 4.5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+
+.collection-hero h1 em,
+.auth-card h1 em {
+  color: var(--olive);
+}
+
+.collection-hero > p:last-child,
+.category-page-heading > p:last-child {
+  max-width: 470px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.category-page-heading {
+  padding-top: 32px;
+  padding-bottom: 20px;
+}
+
+.category-page-heading h1 {
+  margin-top: 10px;
+  font-size: clamp(34px, 4vw, 46px);
+}
+
+.route-loading {
+  min-height: 300px;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.category-page-heading .breadcrumb {
+  margin-bottom: 20px;
+}
+
+.category-pills {
+  display: flex;
+  width: min(100% - 48px, 1120px);
+  gap: 8px;
+  margin: 28px auto 0;
+  padding: 13px 0;
+  overflow-x: auto;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: none;
+}
+
+.category-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.category-pills a {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: #55574f;
+  font-size: 10px;
+}
+
+.category-pills a.selected,
+.category-pills a:hover {
+  border-color: var(--olive);
+  color: white;
+  background: var(--olive);
+}
+
+.collection-page-products {
+  width: min(100% - 48px, 1120px);
+  margin: 18px auto 70px;
+}
+
+.admin-page {
+  width: min(100% - 48px, 1120px);
+  min-height: 520px;
+  margin: 0 auto;
+  padding: 45px 0 70px;
+}
+
+.admin-page > .breadcrumb {
+  margin-bottom: 16px;
+}
+
+.labs-page,
+.lab7-page {
+  width: min(100% - 48px, 1120px);
+  min-height: 480px;
+  margin: 0 auto;
+  padding: 64px 0 80px;
+}
+
+.labs-hero {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  align-items: end;
+  gap: 36px;
+  padding: 38px 42px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, rgb(89 100 77 / 8%), transparent 48%),
+    #fafaf7;
+}
+
+.labs-page h1 {
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.labs-page h1 em {
+  color: var(--olive);
+  font-style: normal;
+}
+
+.lab7-card h1 {
+  margin-top: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 400;
+}
+
+.labs-intro,
+.lab7-card > p:not(.eyebrow) {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.labs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.lab-card {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 24px;
+  border: 1px solid var(--line);
+  background: #fff;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.lab-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--olive);
+  box-shadow: 0 14px 30px rgb(41 43 35 / 8%);
+}
+
+.lab-card-top {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 26px;
+}
+
+.lab-card .lab-number {
+  color: var(--olive);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  line-height: 1;
+}
+
+.lab-status {
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.lab-card h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.lab-card p {
+  margin: 8px 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.lab-card strong {
+  margin-top: auto;
+  color: var(--olive);
+  font-size: 12px;
+}
+
+.lab-card strong span {
+  margin-left: 5px;
+  transition: margin-left 180ms ease;
+}
+
+.lab-card:hover strong span {
+  margin-left: 10px;
+}
+
+.lab7-card {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(28px, 6vw, 54px);
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(145deg, rgb(89 100 77 / 7%), transparent 42%),
+    #fff;
+  box-shadow: 0 18px 50px rgb(41 43 35 / 6%);
+}
+
+.lab7-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.lab-admin-heading {
+  margin-bottom: 18px;
+  padding: 28px 30px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, rgb(89 100 77 / 9%), transparent 55%),
+    #fafaf7;
+}
+
+.lab-admin-heading .breadcrumb {
+  display: flex;
+  margin-bottom: 22px;
+}
+
+.lab-admin-heading h1 {
+  max-width: 720px;
+  margin-top: 8px;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.15;
+}
+
+.admin-page h1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 24px 0 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-tabs button {
+  padding: 10px 14px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+}
+
+.admin-tabs button.active {
+  border-bottom-color: var(--olive);
+  color: var(--olive);
+  font-weight: 700;
+}
+
+.admin-message {
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  background: #f7f7f2;
+  font-size: 12px;
+}
+
+.admin-section h2 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.admin-help {
+  margin-bottom: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.admin-form input,
+.admin-form select {
+  min-width: 180px;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.admin-form button,
+.admin-actions button {
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--olive);
+  color: white;
+  background: var(--olive);
+  cursor: pointer;
+}
+
+.admin-form .admin-secondary,
+.admin-actions button {
+  color: var(--ink);
+  border-color: var(--line);
+  background: white;
+}
+
+.admin-actions .admin-delete {
+  color: #9b3b32;
+}
+
+.admin-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.admin-table th {
+  background: #f7f7f2;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 5px;
+}
+
+.collection-toolbar {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.collection-toolbar > p {
+  font-size: 11px;
+}
+
+.collection-toolbar > p span {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.sort-control select {
+  min-height: 32px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  color: var(--ink);
+  background: white;
+  font-size: 10px;
+}
+
+.details-page {
+  width: min(100% - 48px, 1120px);
+  margin: 0 auto;
+}
+
+.details-breadcrumb {
+  flex-wrap: wrap;
+  margin: 22px 0 18px;
+}
+
+.product-details-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 48px;
+}
+
+.details-image {
+  position: relative;
+  min-height: 490px;
+  background-position: center;
+  background-size: cover;
+}
+
+.details-copy {
+  padding-top: 12px;
+}
+
+.details-copy h1 {
+  margin-top: 9px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(32px, 4vw, 43px);
+  font-weight: 400;
+}
+
+.details-price {
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+.details-price del {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.details-description {
+  margin-top: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.details-availability {
+  margin-top: 14px;
+  color: var(--olive);
+  font-size: 10px;
+}
+
+.details-availability span {
+  margin-right: 5px;
+}
+
+.details-action {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.details-note {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 9px;
+  text-align: center;
+}
+
+.details-note a {
+  color: var(--olive);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.details-specs {
+  margin-top: 25px;
+}
+
+.details-specs h2 {
+  margin-bottom: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.details-specs dl > div {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.details-specs dt {
+  color: var(--muted);
+}
+
+.details-specs dd {
+  margin: 0;
+}
+
+.related-products {
+  margin: 70px 0;
+}
+
+.related-products .section-heading {
+  margin-bottom: 18px;
+}
+
+.related-products .section-heading h2 {
+  font-size: clamp(28px, 3.5vw, 38px);
+}
+
+.related-products .product-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-values {
+  width: min(100% - 48px, 1000px);
+  margin: 0 auto 65px;
+}
+
+.about-values-heading h2,
+.about-invitation h2 {
+  margin-top: 9px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(29px, 3.5vw, 40px);
+  font-weight: 400;
+}
+
+.about-values-heading h2 em {
+  color: var(--olive);
+}
+
+.about-value-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.about-value-grid article {
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.about-value-grid article > span {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+.about-value-grid h3 {
+  margin-top: 8px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.about-value-grid p {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.about-invitation {
+  padding: 38px 20px;
+  background: #f6f5f1;
+  text-align: center;
+}
+
+.about-invitation h2 {
+  font-size: clamp(27px, 3vw, 36px);
+}
+
+.about-invitation .button {
+  margin-top: 16px;
+}
+
+.auth-page {
+  display: grid;
+  width: min(100% - 48px, 1080px);
+  min-height: 570px;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
+  margin: 0 auto;
+  padding: 54px 0;
+}
+
+.auth-page-register {
+  min-height: 640px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.demo-account {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 12px;
+  margin-top: 16px;
+  padding: 10px 12px;
+  border: 1px solid #dde3d7;
+  border-radius: 3px;
+  background: #f7f8f4;
+  font-size: 10px;
+}
+
+.demo-account span {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.demo-account strong {
+  color: var(--olive);
+  font-size: 11px;
+}
+
+.auth-card > .breadcrumb {
+  margin-bottom: 30px;
+}
+
+.auth-card h1 {
+  font-size: clamp(33px, 3.5vw, 42px);
+}
+
+.auth-intro {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.auth-form {
+  margin-top: 22px;
+}
+
+.form-field {
+  display: block;
+  margin-top: 14px;
+}
+
+.form-field > span {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 10px;
+}
+
+.form-field input {
+  width: 100%;
+  min-height: 41px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: white;
+  font-size: 10px;
+}
+
+.auth-options {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  font-size: 9px;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.remember-option input {
+  accent-color: var(--olive);
+}
+
+.auth-help {
+  color: var(--muted);
+}
+
+.auth-submit {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.auth-message {
+  min-height: 0;
+  margin-top: 10px;
+  color: var(--olive);
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.auth-switch {
+  margin-top: 13px;
+  color: var(--muted);
+  font-size: 9px;
+  text-align: center;
+}
+
+.auth-switch a {
+  color: var(--olive);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.auth-aside {
+  position: relative;
+}
+
+.auth-aside-image {
+  min-height: 400px;
+  background: #eeeae2 url("/images/hero-1.jpg") center / cover;
+}
+
+.auth-aside > p {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  left: 12px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  text-shadow: 0 1px 5px rgb(0 0 0 / 45%);
+}
+
+.not-found-page {
+  display: flex;
+  min-height: 350px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.not-found-page h1 {
+  margin-top: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(38px, 5vw, 55px);
+  font-weight: 400;
+}
+
+.not-found-page h1 em {
+  color: var(--olive);
+}
+
+.not-found-page > p:not(.eyebrow) {
+  max-width: 420px;
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.not-found-page .button {
+  margin-top: 18px;
+}
+
+@media (max-width: 760px) {
+  .collection-hero,
+  .category-page-heading,
+  .category-pills,
+  .collection-page-products,
+  .details-page,
+  .about-values,
+  .auth-page {
+    width: calc(100% - 32px);
+  }
+
+  .collection-hero {
+    padding: 38px 0 22px;
+  }
+
+  .collection-hero h1 {
+    font-size: 42px;
+  }
+
+  .category-page-heading {
+    padding-top: 25px;
+  }
+
+  .category-page-heading .breadcrumb {
+    margin-bottom: 15px;
+  }
+
+  .category-pills {
+    gap: 6px;
+  }
+
+  .category-pills a {
+    padding: 7px 10px;
+    font-size: 9px;
+  }
+
+  .collection-page-products {
+    margin: 18px auto 55px;
+  }
+
+  .collection-toolbar > p {
+    font-size: 10px;
+  }
+
+  .collection-toolbar > p span {
+    display: block;
+    margin: 3px 0 0;
+  }
+
+  .sort-control > span {
+    display: none;
+  }
+
+  .sort-control select {
+    max-width: 135px;
+    font-size: 9px;
+  }
+
+  .details-breadcrumb {
+    margin: 17px 0 13px;
+    font-size: 9px;
+  }
+
+  .product-details-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .details-image {
+    min-height: 330px;
+  }
+
+  .details-copy {
+    padding: 0;
+  }
+
+  .related-products {
+    margin: 52px 0;
+  }
+
+  .related-products .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 10px;
+  }
+
+  .about-values {
+    margin-bottom: 45px;
+  }
+
+  .about-value-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .auth-page,
+  .auth-page-register {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 26px;
+    padding: 30px 0 45px;
+  }
+
+  .auth-card > .breadcrumb {
+    margin-bottom: 24px;
+  }
+
+  .auth-aside-image {
+    min-height: 230px;
+  }
+
+  .labs-page,
+  .lab7-page,
+  .admin-page {
+    width: calc(100% - 32px);
+  }
+
+  .labs-page,
+  .lab7-page {
+    padding: 38px 0 55px;
+  }
+
+  .labs-hero {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 26px 22px;
+  }
+
+  .labs-page h1 {
+    font-size: 38px;
+  }
+
+  .labs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-card {
+    min-height: 190px;
+  }
+
+  .lab-admin-heading {
+    padding: 22px 18px;
+  }
+
+  .admin-tabs {
+    overflow-x: auto;
+  }
+
+  .admin-tabs button {
+    flex: 0 0 auto;
+  }
+
+  .admin-form {
+    display: grid;
+  }
+
+  .admin-form input,
+  .admin-form select,
+  .admin-form button {
+    width: 100%;
+  }
+}

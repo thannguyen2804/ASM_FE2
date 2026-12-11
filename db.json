@@ -1,0 +1,143 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Đèn bàn Mây",
+      "price": 890000,
+      "quantity": 12
+    },
+    {
+      "id": 2,
+      "name": "Bình gốm Sương",
+      "price": 520000,
+      "quantity": 8
+    },
+    {
+      "id": 3,
+      "name": "Ghế thư giãn Nếp",
+      "price": 4250000,
+      "quantity": 4
+    },
+    {
+      "id": 4,
+      "name": "Khay gỗ Mộc",
+      "price": 390000,
+      "quantity": 15
+    },
+    {
+      "id": 5,
+      "name": "Bàn cạnh Hạ",
+      "price": 2150000,
+      "quantity": 6
+    },
+    {
+      "id": 6,
+      "name": "Đèn thả Nắng",
+      "price": 1890000,
+      "quantity": 5
+    },
+    {
+      "id": 7,
+      "name": "Gối linen An",
+      "price": 460000,
+      "quantity": 20
+    },
+    {
+      "id": 8,
+      "name": "Bình hoa Đất",
+      "price": 680000,
+      "quantity": 9
+    },
+    {
+      "name": "Bình Bình",
+      "price": 10000000,
+      "quantity": 2,
+      "category": "ceramics",
+      "id": 9
+    },
+    {
+      "name": "Ghế bành Làng",
+      "price": 6800000,
+      "quantity": 3,
+      "category": "furniture",
+      "id": 10
+    },
+    {
+      "name": "Tủ kệ Hương",
+      "price": 5200000,
+      "quantity": 4,
+      "category": "furniture",
+      "id": 11
+    },
+    {
+      "name": "Bàn cafe Tròn",
+      "price": 2950000,
+      "quantity": 7,
+      "category": "furniture",
+      "id": 12
+    },
+    {
+      "name": "Đèn sàn Chiều",
+      "price": 2450000,
+      "quantity": 6,
+      "category": "lighting",
+      "id": 13
+    },
+    {
+      "name": "Đèn treo Mây",
+      "price": 1320000,
+      "quantity": 8,
+      "category": "lighting",
+      "id": 14
+    },
+    {
+      "name": "Đèn ngủ Lụa",
+      "price": 760000,
+      "quantity": 11,
+      "category": "lighting",
+      "id": 15
+    },
+    {
+      "name": "Chén đôi Lá",
+      "price": 310000,
+      "quantity": 18,
+      "category": "ceramics",
+      "id": 16
+    },
+    {
+      "name": "Tượng gốm Viên",
+      "price": 740000,
+      "quantity": 7,
+      "category": "ceramics",
+      "id": 17
+    },
+    {
+      "name": "Lọ hoa Ong",
+      "price": 590000,
+      "quantity": 10,
+      "category": "ceramics",
+      "id": 18
+    },
+    {
+      "name": "Thảm dệt Rêu",
+      "price": 2150000,
+      "quantity": 5,
+      "category": "textiles",
+      "id": 19
+    },
+    {
+      "name": "Chăn linen Gió",
+      "price": 980000,
+      "quantity": 9,
+      "category": "textiles",
+      "id": 20
+    },
+    {
+      "name": "Gối vải Kẻ",
+      "price": 520000,
+      "quantity": 14,
+      "category": "textiles",
+      "id": 21
+    }
+  ]
+}
